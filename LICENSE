@@ -1,0 +1,15 @@
+All Rights Reserved — PORTFOLIO INSPECTION & EVALUATION NOTICE (NON-OPEN-SOURCE)
+
+Copyright (c) 2026 Christopher Liu. All rights reserved.
+
+版权所有 (c) 2026 刘晨川 (Christopher Liu)。保留所有权利（非开源仓库）。
+仅供招聘评估、技术面试审阅与本地复现验证使用；未经书面授权严禁商业使用、量化生产部署、再分发或二次衍生开发。
+
+This repository is published strictly as a read-only portfolio showcase for
+recruiting evaluation, technical interview review, and local reproducibility
+verification. No open-source license is granted. Without prior written
+authorization from the copyright holder, you may NOT:
+1. Use, deploy, or integrate any part of this codebase in commercial products,
+   internal corporate infrastructure, or live quantitative trading workflows.
+2. Redistribute, republish, sublicense, or create derivative works from this
+   repository.
